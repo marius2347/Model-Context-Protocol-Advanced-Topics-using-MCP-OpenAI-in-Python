@@ -1,0 +1,30 @@
+Metadata-Version: 2.4
+Name: notifications
+Version: 0.1.0
+Summary: Demonstration of notifications with MCP
+Requires-Python: >=3.10
+Description-Content-Type: text/markdown
+Requires-Dist: aioconsole>=0.8.1
+Requires-Dist: openai>=1.30.0
+Requires-Dist: python-dotenv>=1.0.0
+Requires-Dist: mcp[cli]>=1.9.3
+
+# MCP Logging and Progress Demo
+
+## Setup
+
+Ensure you've set the `ANTHROPIC_API_KEY` env variable with a valid key.
+
+Install dependencies using uv:
+
+```bash
+uv sync
+```
+
+## Running the Project
+
+Run the MCP client:
+
+```bash
+uv run client.py
+```

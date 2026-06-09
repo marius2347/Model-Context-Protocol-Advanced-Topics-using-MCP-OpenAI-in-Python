@@ -1,0 +1,4 @@
+aioconsole>=0.8.1
+openai>=1.30.0
+python-dotenv>=1.0.0
+mcp[cli]>=1.9.3
